@@ -8,10 +8,10 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Character
   - Water
   - UI
-  - Text
+  - Wall
   - 
   - 
   - 
@@ -41,6 +41,15 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Sprite overlay
+  - name: Character
     uniqueID: 1868061423
+    locked: 0
+  - name: Wall
+    uniqueID: 226168687
+    locked: 0
+  - name: UI
+    uniqueID: 1662503061
+    locked: 0
+  - name: UITop
+    uniqueID: 126524727
     locked: 0

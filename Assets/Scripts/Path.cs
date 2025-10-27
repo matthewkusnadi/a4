@@ -58,7 +58,6 @@ public class PacStudentStepMove : MonoBehaviour
             transform.position += moveDir * tileSize;
             moved++;
 
-            // finished one side
             if (moved >= stepsNeeded)
             {
                 moved = 0;
